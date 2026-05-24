@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header, .footer{
+    background-color: rgb(7, 59, 118);
+    color: rgb(247, 246, 246);
+    text-align: center;
+    padding: 50px;
+}
+.hero-1 img{
+    width: 100%;
+    height: auto;
+
+}
+.hero-2{
+    display: flex;
+    margin-top: 20px;
+}
+.hero-2-2{
+    background-color: rgb(236, 44, 105);
+    color: rgb(247, 246, 246);
+    padding-bottom: 10px;
+    padding-top: 100px;
+    margin-bottom: 23px;
+    margin-top: 20px;
+    text-align: center;
+    align-items: center;
+}
+.hero-3{
+    margin-top: 20px;
+    margin-bottom: 50px;
+    text-align: center;
+    font-size: 24px;
+}
+ .hero-4{
+    display: flex;
+    gap: 100px;
+    margin-left: 130px;
+    margin-right: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.hero-2-1, .hero-2-2,
+ .hero-2-3{
+    width: 33.33%;
+    padding: 20px;
+}
+.hero-2-1 img, .hero-2-2 img, .hero-2-3 img{
+    width: 100%;
+    height: auto;
+}
+.footer{
+    margin-top: 50px;
+}
